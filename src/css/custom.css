@@ -149,3 +149,32 @@ img {
   border-bottom-style: dashed;
   border-bottom-width: 2px;
 }
+
+.text-analysis {
+  margin-left: 1rem;
+  width: fit-content;
+}
+
+.text-analysis hr {
+  margin: 0.5rem 0rem;
+}
+
+.text-analysis-line {
+  margin: 0;
+  font-size: 1.3rem;
+  font-style: italic;
+}
+
+.text-analysis-line-numbers {
+  font-size: 0.85rem;
+  margin-bottom: 0;
+}
+
+.text-analysis-translation {
+  font-size: 0.9rem;
+  white-space: pre;
+}
+
+
+
+

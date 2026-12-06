@@ -7,6 +7,7 @@ import MainPoints from '@site/src/components/MainPoints';
 import ExternalResource from '@site/src/components/ExternalResource';
 import ResourceGrid from '@site/src/components/ResourceGrid';
 import AttributionImage from '@site/src/components/AttributionImage';
+import TextAnalysis from '@site/src/components/TextAnalysis';
 
 export default {
   // Re-use the default mapping
@@ -18,4 +19,5 @@ export default {
   ExternalResource,
   ResourceGrid,
   AttributionImage,
+  TextAnalysis,
 };

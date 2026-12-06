@@ -48,6 +48,10 @@ export default {
                   type: 'doc',
                   id: '3cs/italiano/divina-commedia',
                 },
+                {
+                  type: 'doc',
+                  id: '3cs/italiano/inferno-canto-5',
+                },
               ]
             },
         {
