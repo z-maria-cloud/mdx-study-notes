@@ -6,10 +6,14 @@ export default function TextAnalysis(props) {
     props.lines[props.lines.length -1] = props.lines[props.lines.length -1] + "»"
 
     return (
-        <div className="text-analysis">
+        <div className="text-analysis cool-border">
         <div>
         {props.lines.map((line) => {
-            return <p className="text-analysis-line" key={line}>{line}</p>;
+            if (line != "") {
+                return <p className="text-analysis-line" key={line}>{line}</p>
+            } else {
+                return <p></p>
+            };
         })}
         <p className="text-analysis-line-numbers">(vv. {props.lineNumbers[0]}-{props.lineNumbers[1]})</p>
         </div>

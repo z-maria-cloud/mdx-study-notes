@@ -153,6 +153,8 @@ img {
 .text-analysis {
   margin-left: 1rem;
   width: fit-content;
+  margin-bottom: 1.25rem;
+  border-color: var(--ifm-color-secondary-dark);
 }
 
 .text-analysis hr {
@@ -172,9 +174,15 @@ img {
 
 .text-analysis-translation {
   font-size: 0.9rem;
-  white-space: pre;
+  /* white-space: pre; */
 }
 
+.text-analysis-translation p {
+  margin: 0;
+}
 
-
-
+@media screen and (max-width: 996px) {
+  .text-analysis-line {
+    font-size: initial;
+  }
+}
